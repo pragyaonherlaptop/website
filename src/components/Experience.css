@@ -1,0 +1,41 @@
+.experience-item {
+  padding: 0.9rem 0;
+  border-left: 2px solid var(--border);
+  padding-left: 1rem;
+}
+
+.experience-item + .experience-item {
+  margin-top: 0.5rem;
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.experience-role {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+}
+
+.experience-period {
+  font-size: 0.8rem;
+  color: var(--accent-soft-text, var(--accent));
+  white-space: nowrap;
+}
+
+.experience-company {
+  margin: 0.15rem 0 0.4rem;
+  font-size: 0.9rem;
+  color: var(--text-subtle);
+}
+
+.experience-description {
+  margin: 0;
+  font-size: 0.92rem;
+}

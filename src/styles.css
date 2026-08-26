@@ -1,0 +1,129 @@
+/* ============================================================
+   THEME — tweak these variables to change the whole look.
+   ============================================================ */
+:root {
+  --bg: #0f1117;               /* page background */
+  --surface: #171a23;          /* card background */
+  --accent: #6c63ff;           /* main violet accent */
+  --accent-strong: #857dff;    /* accent on hover */
+  --accent-soft: rgba(108, 99, 255, 0.12);
+  --text: #e8eaf2;             /* main text */
+  --text-muted: #b6bccd;       /* paragraph text */
+  --text-subtle: #8a90a3;      /* secondary text */
+  --border: rgba(255, 255, 255, 0.08);
+  --chip-bg: rgba(255, 255, 255, 0.04);
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Page layout ---------- */
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background:
+    radial-gradient(600px circle at 15% 10%, rgba(108, 99, 255, 0.14), transparent 55%),
+    radial-gradient(700px circle at 85% 90%, rgba(108, 99, 255, 0.1), transparent 55%),
+    var(--bg);
+}
+
+/* ---------- Profile card ---------- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+  max-width: 560px;
+  width: 100%;
+  padding: 2.75rem 2.25rem;
+  text-align: center;
+}
+
+.profile-header {
+  margin-bottom: 2.25rem;
+}
+
+.avatar {
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 24px rgba(108, 99, 255, 0.35);
+  margin-bottom: 1.25rem;
+}
+
+.name {
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.4rem;
+  color: var(--text);
+}
+
+.tagline {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--accent-strong);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin: 0 0 1.25rem;
+}
+
+.intro {
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0 auto;
+  max-width: 42ch;
+}
+
+.education-item {
+  margin: 0 0 0.75rem;
+}
+
+.education-item:last-child {
+  margin-bottom: 0;
+}
+
+.education-item strong {
+  color: var(--text);
+}
+
+.education-note {
+  font-size: 0.88rem;
+  color: var(--text-subtle);
+}
+
+/* ---------- Accessibility ---------- */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 480px) {
+  .card {
+    padding: 2rem 1.5rem;
+    border-radius: 1.25rem;
+  }
+
+  .name {
+    font-size: 1.5rem;
+  }
+}
