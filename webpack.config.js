@@ -12,7 +12,8 @@ module.exports = {
   output: {
     path: path.resolve(__dirname, 'dist'),
     filename: 'bundle.js',
-    publicPath: '/website/',
+    // 'auto' works both locally (root path) and on GitHub Pages (/website/ subpath)
+    publicPath: 'auto',
     clean: true,
   },
   module: {
