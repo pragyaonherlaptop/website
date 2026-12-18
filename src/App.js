@@ -67,7 +67,7 @@ function App() {
       <div className="card">
         <header className="profile-header">
           <img className="avatar" src={profile.avatarUrl} alt={`${profile.name} avatar`} />
-          <h1 className="name">Hello, I'm {profile.name}!</h1>
+          <h1 className="name">Hello, I&apos;m {profile.name}!</h1>
           <p className="tagline">{typedTagline}<span className="cursor">|</span></p>
           <p className="intro">{profile.about}</p>
         </header>
